@@ -4,204 +4,699 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bella Essentials | Nigeria</title>
+<meta name="theme-color" content="#800040">
+<meta name="description" content="Shop perfumes, jewellery and beauty essentials at Bella Essentials Nigeria.">
+<title>Bella Essentials | Beauty & Elegance</title>
+
 <style>
-* { box-sizing: border-box; }
+:root {
+  --wine: #800040;
+  --dark-wine: #57002d;
+  --pink: #f8c8dc;
+  --light-pink: #fff0f5;
+  --white: #ffffff;
+  --text: #402333;
+  --muted: #806b76;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #fff8fb;
-  color: #4a1730;
+  background: #fffafd;
+  color: var(--text);
 }
-header {
-  background: #800040;
-  color: white;
-  padding: 22px 16px;
-  text-align: center;
+
+button, input {
+  font: inherit;
 }
-header h1 { margin: 0; font-size: 28px; }
-nav {
-  background: white;
-  padding: 14px;
-  text-align: center;
-  position: sticky;
-  top: 0;
-  box-shadow: 0 2px 8px #0001;
-}
-nav a {
-  color: #800040;
-  text-decoration: none;
-  margin: 0 10px;
-  font-weight: bold;
-}
-.hero {
-  padding: 55px 20px;
-  text-align: center;
-  background: linear-gradient(135deg,#f8c8dc,#fff0f5);
-}
-.hero h2 { font-size: 30px; }
-.hero button, .product button, .checkout {
-  background: #800040;
-  color: white;
-  border: 0;
-  padding: 12px 20px;
-  border-radius: 25px;
+
+button {
   cursor: pointer;
 }
-section { padding: 25px 16px; }
-.section-title { text-align: center; }
-.categories, .products {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 14px;
-}
-.category, .product {
-  background: white;
-  padding: 16px;
-  border-radius: 14px;
-  text-align: center;
-  box-shadow: 0 3px 12px #80004012;
-}
-.category { font-weight: bold; }
-.product .photo {
-  background: #fce1ed;
-  border-radius: 12px;
-  padding: 25px 5px;
-  font-size: 42px;
-}
-.product h3 { font-size: 16px; }
-.price { color: #800040; font-weight: bold; }
-.product button { width: 100%; }
-#cart {
-  background: #fff0f5;
-  border-radius: 14px;
-  padding: 18px;
-}
-footer {
-  background: #800040;
+
+header {
+  background: var(--wine);
   color: white;
-  padding: 25px;
+  text-align: center;
+  padding: 24px 15px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  background: white;
+  padding: 16px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px #00000012;
+}
+
+nav a {
+  color: var(--wine);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.cart-link {
+  background: var(--light-pink);
+  padding: 9px 14px;
+  border-radius: 20px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f5c1d5, #fff0f5, #f8d9e7);
+  padding: 65px 20px;
   text-align: center;
 }
-@media(min-width:700px) {
-  .products { grid-template-columns: repeat(3,1fr); }
-  .categories { grid-template-columns: repeat(3,1fr); }
+
+.hero small {
+  color: var(--wine);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin: 15px 0;
+  color: var(--dark-wine);
+}
+
+.hero p {
+  max-width: 450px;
+  margin: 0 auto 25px;
+  line-height: 1.7;
+  color: #654354;
+}
+
+.primary-button {
+  display: inline-block;
+  background: var(--wine);
+  color: white;
+  padding: 14px 26px;
+  border-radius: 30px;
+  border: none;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 42px 16px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  color: var(--wine);
+  margin-bottom: 8px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.category {
+  border: 1px solid #f3d6e3;
+  background: white;
+  border-radius: 14px;
+  padding: 19px 8px;
+  text-align: center;
+  color: var(--wine);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.category:hover,
+.category.active {
+  background: var(--wine);
+  color: white;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin: 20px 0 28px;
+}
+
+.filter-button {
+  border: 1px solid var(--wine);
+  background: white;
+  color: var(--wine);
+  padding: 9px 15px;
+  border-radius: 25px;
+}
+
+.filter-button.active {
+  background: var(--wine);
+  color: white;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.product {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px #80004012;
+  border: 1px solid #f5e5ed;
+}
+
+.product img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+  background: var(--light-pink);
+}
+
+.product-info {
+  padding: 14px;
+}
+
+.product-info h3 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.description {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  min-height: 36px;
+}
+
+.price {
+  color: var(--wine);
+  font-size: 18px;
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+.add-button {
+  background: var(--wine);
+  color: white;
+  border: none;
+  padding: 12px 8px;
+  width: 100%;
+  border-radius: 25px;
+  font-size: 13px;
+}
+
+.add-button:active {
+  background: var(--dark-wine);
+}
+
+.cart-section {
+  background: var(--light-pink);
+  border-radius: 18px;
+  margin: 25px auto;
+  padding: 25px 18px;
+}
+
+.cart-section h2 {
+  color: var(--wine);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e8bfd0;
+}
+
+.cart-item-info {
+  flex: 1;
+  font-size: 14px;
+}
+
+.cart-item-info strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 7px;
+}
+
+.quantity button {
+  border: none;
+  background: white;
+  color: var(--wine);
+  border-radius: 50%;
+  width: 27px;
+  height: 27px;
+  font-weight: bold;
+}
+
+.remove-button {
+  border: none;
+  background: transparent;
+  color: #b00045;
+  font-size: 12px;
+  padding: 8px;
+}
+
+.cart-total {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--wine);
+  margin: 20px 0;
+}
+
+.checkout {
+  width: 100%;
+  padding: 15px;
+  background: #16834b;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.empty {
+  color: var(--muted);
+  padding: 15px 0;
+}
+
+.info {
+  text-align: center;
+  line-height: 1.8;
+}
+
+footer {
+  background: var(--wine);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer p {
+  font-size: 13px;
+}
+
+@media(max-width: 650px) {
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .product img {
+    height: 155px;
+  }
+
+  .product-info {
+    padding: 11px;
+  }
+
+  .hero h2 {
+    font-size: 29px;
+  }
+
+  .categories {
+    gap: 7px;
+  }
+
+  .category {
+    font-size: 12px;
+    padding: 15px 5px;
+  }
+}
+
+@media(max-width: 350px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
   <h1>Bella Essentials ❤️</h1>
-  <p>Beauty, fragrance and elegance.</p>
+  <p>Beauty, Fragrance & Elegance</p>
 </header>
 
 <nav>
   <a href="#home">Home</a>
+  <a href="#categories">Categories</a>
   <a href="#shop">Shop</a>
-  <a href="#cart">Cart 🛍️</a>
+  <a href="#cart" class="cart-link">
+    Cart 🛍️ (<span id="cart-count">0</span>)
+  </a>
 </nav>
 
 <div class="hero" id="home">
+  <small>WELCOME TO BELLA ESSENTIALS</small>
   <h2>Your Beauty, Your Style.</h2>
-  <p>Discover perfumes, jewellery and everyday essentials.</p>
-  <a href="#shop"><button>Explore Our Store</button></a>
+  <p>
+    Discover beautiful fragrances, stylish jewellery
+    and everyday beauty essentials at affordable prices.
+  </p>
+  <a href="#shop" class="primary-button">Shop Now</a>
 </div>
 
-<section>
-  <h2 class="section-title">Shop by Category</h2>
+<section id="categories">
+  <div class="section-heading">
+    <h2>Shop Our Categories</h2>
+    <p>Find something beautiful for yourself.</p>
+  </div>
+
   <div class="categories">
-    <div class="category">🌸 Perfumes</div>
-    <div class="category">💎 Jewellery</div>
-    <div class="category">🎀 Girls' Essentials</div>
+    <div class="category active" onclick="filterProducts('All',this)">
+      🌸 Perfumes
+    </div>
+    <div class="category" onclick="filterProducts('Jewellery',this)">
+      💎 Jewellery
+    </div>
+    <div class="category" onclick="filterProducts('Essentials',this)">
+      🎀 Essentials
+    </div>
   </div>
 </section>
 
 <section id="shop">
-  <h2 class="section-title">Our Products</h2>
-  <p style="text-align:center">Beautiful finds for everyday living.</p>
+  <div class="section-heading">
+    <h2>Our Products</h2>
+    <p>Beauty and elegance, all in one place.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter-button active"
+      onclick="filterProducts('All',this)">All Products</button>
+    <button class="filter-button"
+      onclick="filterProducts('Perfumes',this)">Perfumes</button>
+    <button class="filter-button"
+      onclick="filterProducts('Jewellery',this)">Jewellery</button>
+    <button class="filter-button"
+      onclick="filterProducts('Essentials',this)">Essentials</button>
+  </div>
+
   <div class="products" id="products"></div>
 </section>
 
 <section id="cart">
-  <h2>Your Shopping Cart 🛍️</h2>
-  <div id="cart-items">Your cart is empty.</div>
-  <h3 id="total">Total: ₦0</h3>
-  <button class="checkout" onclick="checkout()">Order on WhatsApp</button>
-  <p><small>Delivery arrangements will be confirmed with you.</small></p>
+  <div class="cart-section">
+    <h2>Your Shopping Cart 🛍️</h2>
+    <div id="cart-items">
+      <p class="empty">Your cart is empty.</p>
+    </div>
+
+    <div class="cart-total" id="total">Total: ₦0</div>
+
+    <button class="checkout" onclick="checkout()">
+      Order on WhatsApp
+    </button>
+
+    <p class="description">
+      Delivery arrangements and availability will be confirmed
+      with you on WhatsApp.
+    </p>
+  </div>
+</section>
+
+<section class="info">
+  <h2 style="color:#800040">Why Shop With Bella?</h2>
+  <p>Beautiful finds • Affordable prices • Easy WhatsApp ordering</p>
+  <p>Serving customers across Nigeria 🇳🇬</p>
 </section>
 
 <footer>
-  <h3>Bella Essentials</h3>
-  <p>Serving beauty lovers across Nigeria 🇳🇬</p>
-  <p>Thank you for shopping with us ❤️</p>
+  <h2>Bella Essentials ❤️</h2>
+  <p>Beauty, fragrance and elegance.</p>
+  <p>Thank you for shopping with us.</p>
+  <p>Made with love in Nigeria 🇳🇬</p>
 </footer>
 
 <script>
+const WHATSAPP_NUMBER = "2349075467706";
+
 const products = [
-  {name:"Perfume Oil",price:3500,emoji:"🌸"},
-  {name:"Body Mist",price:5000,emoji:"🧴"},
-  {name:"Roll-on Perfume",price:2500,emoji:"✨"},
-  {name:"Fashion Necklace",price:4000,emoji:"🏅"},
-  {name:"Fashion Earrings",price:2000,emoji:"💎"},
-  {name:"Lip Gloss",price:2500,emoji:"💄"}
+  {
+    id: 1,
+    name: "Luxury Perfume",
+    category: "Perfumes",
+    price: 3500,
+    description: "A beautiful fragrance for everyday use.",
+    image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"
+  },
+  {
+    id: 2,
+    name: "Body Mist",
+    category: "Perfumes",
+    price: 5000,
+    description: "A refreshing fragrance for your daily routine.",
+    image: "https://images.unsplash.com/photo-1541643600914-78b084683601?w=600"
+  },
+  {
+    id: 3,
+    name: "Roll-on Perfume",
+    category: "Perfumes",
+    price: 2500,
+    description: "A compact fragrance for your handbag.",
+    image: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600"
+  },
+  {
+    id: 4,
+    name: "Fashion Necklace",
+    category: "Jewellery",
+    price: 4000,
+    description: "A stylish accessory for your outfit.",
+    image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600"
+  },
+  {
+    id: 5,
+    name: "Fashion Earrings",
+    category: "Jewellery",
+    price: 2000,
+    description: "Elegant earrings for everyday styling.",
+    image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600"
+  },
+  {
+    id: 6,
+    name: "Fashion Bracelet",
+    category: "Jewellery",
+    price: 3500,
+    description: "A lovely finishing touch for your look.",
+    image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600"
+  },
+  {
+    id: 7,
+    name: "Beauty Essentials",
+    category: "Essentials",
+    price: 2500,
+    description: "A little beauty treat for your everyday routine.",
+    image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"
+  },
+  {
+    id: 8,
+    name: "Beauty Accessories",
+    category: "Essentials",
+    price: 2000,
+    description: "Simple accessories for your beauty collection.",
+    image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"
+  },
+  {
+    id: 9,
+    name: "Lip Gloss",
+    category: "Essentials",
+    price: 2500,
+    description: "A lovely addition to your makeup collection.",
+    image: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600"
+  }
 ];
 
 let cart = [];
+let currentFilter = "All";
 
-function naira(amount) {
+function formatNaira(amount) {
   return "₦" + amount.toLocaleString("en-NG");
 }
 
 function showProducts() {
-  document.getElementById("products").innerHTML =
-    products.map((p,i) => `
-      <div class="product">
-        <div class="photo">${p.emoji}</div>
+  const container = document.getElementById("products");
+
+  const filtered = currentFilter === "All"
+    ? products
+    : products.filter(p => p.category === currentFilter);
+
+  container.innerHTML = filtered.map(p => `
+    <article class="product">
+      <img
+        src="${p.image}"
+        alt="${p.name}"
+        loading="lazy"
+        onerror="this.style.display='none'"
+      >
+      <div class="product-info">
         <h3>${p.name}</h3>
-        <p class="price">${naira(p.price)}</p>
-        <button onclick="addToCart(${i})">Add to Cart</button>
+        <div class="description">${p.description}</div>
+        <div class="price">${formatNaira(p.price)}</div>
+        <button class="add-button" onclick="addToCart(${p.id})">
+          Add to Cart
+        </button>
       </div>
-    `).join("");
+    </article>
+  `).join("");
 }
 
-function addToCart(index) {
-  cart.push(products[index]);
+function filterProducts(category, button) {
+  currentFilter = category;
+
+  document.querySelectorAll(".filter-button, .category")
+    .forEach(el => el.classList.remove("active"));
+
+  button.classList.add("active");
+  showProducts();
+}
+
+function addToCart(id) {
+  const product = products.find(p => p.id === id);
+  const existing = cart.find(item => item.id === id);
+
+  if (existing) {
+    existing.quantity++;
+  } else {
+    cart.push({...product, quantity: 1});
+  }
+
+  showCart();
+}
+
+function changeQuantity(id, amount) {
+  const item = cart.find(p => p.id === id);
+  if (!item) return;
+
+  item.quantity += amount;
+
+  if (item.quantity <= 0) {
+    removeFromCart(id);
+    return;
+  }
+
+  showCart();
+}
+
+function removeFromCart(id) {
+  cart = cart.filter(p => p.id !== id);
   showCart();
 }
 
 function showCart() {
-  const items = document.getElementById("cart-items");
+  const container = document.getElementById("cart-items");
+  const count = cart.reduce((sum,p) => sum + p.quantity, 0);
+
+  document.getElementById("cart-count").textContent = count;
+
   if (cart.length === 0) {
-    items.textContent = "Your cart is empty.";
+    container.innerHTML =
+      '<p class="empty">Your cart is empty.</p>';
   } else {
-    items.innerHTML = cart.map(p =>
-      `<p>${p.name} — ${naira(p.price)}</p>`
-    ).join("");
+    container.innerHTML = cart.map(p => `
+      <div class="cart-item">
+        <div class="cart-item-info">
+          <strong>${p.name}</strong>
+          ${formatNaira(p.price)} each
+
+          <div class="quantity">
+            <button onclick="changeQuantity(${p.id},-1)">−</button>
+            <span>${p.quantity}</span>
+            <button onclick="changeQuantity(${p.id},1)">+</button>
+          </div>
+        </div>
+
+        <div>
+          <strong>${formatNaira(p.price * p.quantity)}</strong>
+          <br>
+          <button class="remove-button"
+            onclick="removeFromCart(${p.id})">
+            Remove
+          </button>
+        </div>
+      </div>
+    `).join("");
   }
 
-  const total = cart.reduce((sum,p) => sum + p.price,0);
+  const total = cart.reduce(
+    (sum,p) => sum + p.price * p.quantity, 0
+  );
+
   document.getElementById("total").textContent =
-    "Total: " + naira(total);
+    "Total: " + formatNaira(total);
 }
 
 function checkout() {
   if (cart.length === 0) {
-    alert("Please add a product to your cart first.");
+    alert("Your shopping cart is empty. Please add a product first.");
     return;
   }
 
-  const number = "2349075467706";
-  const message = "Hello Bella Essentials! I want to order:\n" +
-    cart.map(p => p.name + " - " + naira(p.price)).join("\n") +
-    "\nTotal: " +
-    naira(cart.reduce((sum,p) => sum + p.price,0));
-
-  window.open(
-    "https://wa.me/" + number + "?text=" +
-    encodeURIComponent(message),
-    "_blank"
+  const lines = cart.map(p =>
+    p.name + " x " + p.quantity +
+    " = " + formatNaira(p.price * p.quantity)
   );
+
+  const total = cart.reduce(
+    (sum,p) => sum + p.price * p.quantity, 0
+  );
+
+  const message =
+    "Hello Bella Essentials! ❤️ I want to place an order:\n\n" +
+    lines.join("\n") +
+    "\n\nTotal: " + formatNaira(total) +
+    "\n\nPlease confirm availability and delivery details.";
+
+  const url =
+    "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank");
 }
 
 showProducts();
